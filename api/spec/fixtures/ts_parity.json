@@ -1,0 +1,286 @@
+{
+ "matches": [
+  {
+   "mov": "2026-10-28|1190000",
+   "folios": [
+    "1001"
+   ],
+   "kind": "exacto",
+   "score": 100,
+   "status": "auto",
+   "reasons": [
+    "monto exacto",
+    "RUT del cliente en la glosa",
+    "folio 1001 en la glosa",
+    "nombre coincide 100%"
+   ],
+   "aplicado": [
+    1190000
+   ]
+  },
+  {
+   "mov": "2026-11-10|810000",
+   "folios": [
+    "1011"
+   ],
+   "kind": "exacto",
+   "score": 100,
+   "status": "auto",
+   "reasons": [
+    "monto exacto",
+    "RUT del cliente en la glosa",
+    "folio 1011 en la glosa",
+    "neto de NC 501 ($90.000)"
+   ],
+   "aplicado": [
+    810000
+   ]
+  },
+  {
+   "mov": "2026-11-13|640000",
+   "folios": [
+    "1014"
+   ],
+   "kind": "exacto",
+   "score": 100,
+   "status": "auto",
+   "reasons": [
+    "monto exacto",
+    "referencia de pago F1014-6"
+   ],
+   "aplicado": [
+    640000
+   ]
+  },
+  {
+   "mov": "2026-11-03|4760000",
+   "folios": [
+    "1004",
+    "1005",
+    "1006"
+   ],
+   "kind": "agrupado",
+   "score": 100,
+   "status": "auto",
+   "reasons": [
+    "la suma de 3 facturas calza con el monto",
+    "RUT del cliente en la glosa",
+    "folio 1004, 1005, 1006 en la glosa",
+    "nombre coincide 100%"
+   ],
+   "aplicado": [
+    2380000,
+    595000,
+    1785000
+   ]
+  },
+  {
+   "mov": "2026-11-05|1428000",
+   "folios": [
+    "1008"
+   ],
+   "kind": "exacto",
+   "score": 95,
+   "status": "revisar",
+   "reasons": [
+    "monto exacto",
+    "RUT del cliente en la glosa",
+    "nombre coincide 100%",
+    "ambigua: también calza el folio 1009 (95 pts vs 95)"
+   ],
+   "aplicado": [
+    1428000
+   ]
+  },
+  {
+   "mov": "2026-10-30|452200",
+   "folios": [
+    "1002"
+   ],
+   "kind": "exacto",
+   "score": 85,
+   "status": "auto",
+   "reasons": [
+    "monto exacto",
+    "folio 1002 en la glosa",
+    "nombre coincide 100%"
+   ],
+   "aplicado": [
+    452200
+   ]
+  },
+  {
+   "mov": "2026-11-09|119000",
+   "folios": [
+    "1010"
+   ],
+   "kind": "exacto",
+   "score": 85,
+   "status": "auto",
+   "reasons": [
+    "monto exacto",
+    "folio 1010 en la glosa",
+    "nombre coincide 100%"
+   ],
+   "aplicado": [
+    119000
+   ]
+  },
+  {
+   "mov": "2026-11-11|250000",
+   "folios": [
+    "1012"
+   ],
+   "kind": "parcial",
+   "score": 85,
+   "status": "revisar",
+   "reasons": [
+    "pago parcial: queda $350.000",
+    "RUT del cliente en la glosa",
+    "folio 1012 en la glosa"
+   ],
+   "aplicado": [
+    250000
+   ]
+  },
+  {
+   "mov": "2026-11-12|3333330",
+   "folios": [
+    "1013"
+   ],
+   "kind": "parcial",
+   "score": 85,
+   "status": "revisar",
+   "reasons": [
+    "pago parcial: queda $3",
+    "RUT del cliente en la glosa",
+    "folio 1013 en la glosa"
+   ],
+   "aplicado": [
+    3333330
+   ]
+  },
+  {
+   "mov": "2026-11-04|357000",
+   "folios": [
+    "1007"
+   ],
+   "kind": "exacto",
+   "score": 60,
+   "status": "revisar",
+   "reasons": [
+    "monto exacto",
+    "nombre coincide 67%"
+   ],
+   "aplicado": [
+    357000
+   ]
+  }
+ ],
+ "unmatchedMovements": [
+  "2026-11-02|89990",
+  "2026-11-06|75000",
+  "2026-11-08|1240"
+ ],
+ "unmatchedInvoices": [
+  "1003",
+  "1009"
+ ],
+ "saldos": {
+  "1001": 0,
+  "1002": 0,
+  "1003": 89990,
+  "1004": 0,
+  "1005": 0,
+  "1006": 0,
+  "1007": 0,
+  "1008": 0,
+  "1009": 1428000,
+  "1010": 0,
+  "1011": 0,
+  "1012": 350000,
+  "1013": 3,
+  "1014": 0
+ },
+ "ncSinAplicar": [],
+ "cobranza": {
+  "clientes": [
+   {
+    "rut": "77.678.900-3",
+    "razonSocial": "Agrícola El Boldo Ltda",
+    "facturas": [
+     {
+      "invoiceId": "77678900-3|33|1009",
+      "folio": "1009",
+      "vencimiento": "2026-11-21",
+      "saldo": 1428000,
+      "dias": 16,
+      "tramo": "1-30",
+      "referencia": "F1009-K"
+     }
+    ],
+    "totalSaldo": 1428000,
+    "totalVencido": 1428000,
+    "prioridad": {
+     "ponderado": 1428000,
+     "vencidas": 1,
+     "puntaje": 1428001,
+     "explicacion": "$1.428.000 × 1 (tramo 1-30) = $1.428.000, más 1 por cantidad de facturas vencidas"
+    }
+   },
+   {
+    "rut": "78.345.670-2",
+    "razonSocial": "Panadería La Espiga",
+    "facturas": [
+     {
+      "invoiceId": "78345670-2|33|1003",
+      "folio": "1003",
+      "vencimiento": "2026-11-06",
+      "saldo": 89990,
+      "dias": 31,
+      "tramo": "31-60",
+      "referencia": "F1003-0"
+     }
+    ],
+    "totalSaldo": 89990,
+    "totalVencido": 89990,
+    "prioridad": {
+     "ponderado": 179980,
+     "vencidas": 1,
+     "puntaje": 179981,
+     "explicacion": "$89.990 × 2 (tramo 31-60) = $179.980, más 1 por cantidad de facturas vencidas"
+    }
+   }
+  ],
+  "excluidas": [
+   {
+    "invoiceId": "76567890-0|33|1007",
+    "folio": "1007",
+    "rut": "76.567.890-0",
+    "razonSocial": "Clínica Dental Sonrisa SpA",
+    "motivo": "posible pago en revisión (abono del 04-11 por $357.000)"
+   },
+   {
+    "invoiceId": "77678900-3|33|1008",
+    "folio": "1008",
+    "rut": "77.678.900-3",
+    "razonSocial": "Agrícola El Boldo Ltda",
+    "motivo": "posible pago en revisión (abono del 05-11 por $1.428.000)"
+   },
+   {
+    "invoiceId": "78345670-2|33|1012",
+    "folio": "1012",
+    "rut": "78.345.670-2",
+    "razonSocial": "Panadería La Espiga",
+    "motivo": "posible pago en revisión (abono del 11-11 por $250.000)"
+   },
+   {
+    "invoiceId": "79456780-8|33|1013",
+    "folio": "1013",
+    "rut": "79.456.780-8",
+    "razonSocial": "Constructora Maipo SA",
+    "motivo": "posible pago en revisión (abono del 12-11 por $3.333.330)"
+   }
+  ]
+ }
+}

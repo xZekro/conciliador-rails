@@ -1,0 +1,10 @@
+api/log/*
+api/tmp/*
+!api/log/.keep
+!api/tmp/.keep
+api/storage/
+api/config/master.key
+api/config/*.key
+api/.env*
+*.log
+.DS_Store
